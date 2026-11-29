@@ -1,0 +1,43 @@
+{
+  "width": 592,
+  "fps": 10,
+  "duration": 12,
+  "colors": 256,
+  "dither": "none",
+  "clip_to_base_alpha": true,
+  "layers": [
+    {
+      "id": "select",
+      "enter": {
+        "start": 2.3,
+        "end": 2.7
+      },
+      "exit": {
+        "start": 5.2,
+        "end": 5.6
+      }
+    },
+    {
+      "id": "confirm",
+      "enter": {
+        "start": 5,
+        "end": 5.4
+      },
+      "exit": {
+        "start": 8.3,
+        "end": 8.7
+      }
+    },
+    {
+      "id": "digest",
+      "enter": {
+        "start": 8,
+        "end": 8.4
+      },
+      "exit": {
+        "start": 11.4,
+        "end": 11.8
+      }
+    }
+  ]
+}

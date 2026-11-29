@@ -1,0 +1,35 @@
+{
+  "name": "lib-update-notifier",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "packageManager": "bun@1.4.4",
+  "trustedDependencies": [],
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "db:migrate": "bun run src/db/migrate.ts",
+    "digest": "bun run src/digest/cli.ts",
+    "webhook:register": "bun run src/webhook/register.ts register",
+    "webhook:info": "bun run src/webhook/register.ts info",
+    "webhook:delete": "bun run src/webhook/register.ts delete",
+    "subscribe": "bun run src/scripts/subscribe.ts",
+    "deploy": "vercel --prod --yes",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "scheduler": "bun run src/digest/scheduler.ts",
+    "digest:tick": "bun run src/digest/scheduler.ts --once"
+  },
+  "dependencies": {
+    "@js-temporal/polyfill": "^0.5.1",
+    "@vercel/queue": "^0.11.0",
+    "@vercel/schedules": "^0.0.3",
+    "grammy": "^1.46.0",
+    "pg": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.2",
+    "@types/pg": "^8.23.1",
+    "typescript": "^7.0.2"
+  }
+}

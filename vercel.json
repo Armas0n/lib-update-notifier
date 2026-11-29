@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "api/scheduled-digest.ts": {
+      "experimentalTriggers": [
+        {
+          "type": "queue/v2beta",
+          "topic": "library-digest",
+          "maxDeliveries": 3,
+          "retryAfterSeconds": 900
+        }
+      ],
+      "includeFiles": "certs/supabase-root-2021.crt"
+    },
+    "api/{digest,setup,webhook}.ts": {
+      "includeFiles": "certs/supabase-root-2021.crt"
+    }
+  }
+}
